@@ -162,7 +162,9 @@ figcaption span.cap { color: var(--muted); font-size: .98rem; flex-basis: 100%; 
 .socials h2 { color: #fff; }
 .socials .section-head p { color: rgba(255, 245, 225, 0.86); }
 .socials .eyebrow { color: var(--gold-light); }
-.social-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.social-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+.social-grid .social { grid-column: span 2; }
+.social-grid .social:nth-child(4) { grid-column: 2 / span 2; }
 .social {
   display: flex; align-items: center; gap: 14px;
   padding: 18px 20px;
@@ -233,6 +235,7 @@ footer.site {
   .hero-card { grid-template-columns: auto 1fr; }
   .hero-cta { grid-column: 1 / -1; flex-direction: row; justify-content: flex-start; align-items: center; gap: 20px; flex-wrap: wrap; }
   .social-grid { grid-template-columns: repeat(2, 1fr); }
+  .social-grid .social, .social-grid .social:nth-child(4) { grid-column: auto; }
   .help-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 680px) {
@@ -257,6 +260,7 @@ footer.site {
   figcaption { flex-wrap: wrap; }
   figcaption span.cap { margin-left: 0; text-align: left; width: 100%; }
   .social-grid { grid-template-columns: 1fr; gap: 12px; }
+  .social-grid .social, .social-grid .social:nth-child(4) { grid-column: auto; }
   .card { padding: 24px 20px; border-radius: 22px; }
   .foot { justify-content: center; text-align: center; }
 }
