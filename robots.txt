@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mikecopenhaver.github.io/monkey-mountain-support/sitemap.xml
